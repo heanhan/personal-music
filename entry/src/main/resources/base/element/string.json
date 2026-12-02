@@ -1,0 +1,28 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "九歌"
+    },
+    {
+      "name": "reason_internet",
+      "value": "用于下载音源脚本与解析音乐播放链接"
+    },
+    {
+      "name": "reason_microphone",
+      "value": "用于听歌识曲的「周围声音」来源：录一小段环境声音来识别正在播放的歌曲"
+    },
+    {
+      "name": "reason_file_persist",
+      "value": "用于记住导入的本地音乐文件位置：重启后直接读取原文件，不必复制一份到应用目录"
+    }
+  ]
+}

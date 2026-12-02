@@ -1,0 +1,25 @@
+import listDescTest from './ListDesc.test';
+import heartModeTest from './HeartMode.test';
+import localMusicTest from './LocalMusic.test';
+import localUnitTest from './LocalUnit.test';
+import lyricMatchTest from './LyricMatch.test';
+import jgMetadataTest from './JgMetadata.test';
+import musicSearchTest from './MusicSearch.test';
+import playlistLinkTest from './PlaylistLink.test';
+import shuffleBagTest from './ShuffleBag.test';
+import txWySearchTest from './TxWySearch.test';
+import webDavTest from './WebDav.test';
+
+export default function testsuite() {
+  listDescTest();
+  heartModeTest();
+  localMusicTest();
+  localUnitTest();
+  lyricMatchTest();
+  jgMetadataTest();
+  musicSearchTest();
+  playlistLinkTest();
+  shuffleBagTest();
+  txWySearchTest();
+  webDavTest();
+}
